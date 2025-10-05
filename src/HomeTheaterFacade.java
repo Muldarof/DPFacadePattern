@@ -29,6 +29,8 @@ public class HomeTheaterFacade {
         amp.setStreamingPlayer(player);
         amp.setSurroundSound();
         amp.setVolume(5);
+        player.on();
+        player.play(movie);
 
     }
     public void endMovie(){}
