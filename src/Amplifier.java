@@ -1,3 +1,5 @@
+import java.util.stream.Stream;
+
 public class Amplifier {
     Tuner tuner;
     StreamingPlayer player;
@@ -9,7 +11,10 @@ public class Amplifier {
 
     public void on(){System.out.println("Amplifier On");}
     public void off(){System.out.println("Amplifier Off");}
-    public void setStreamingPlayer(){System.out.println("Amplifier Set Streaming Player");}
+    public void setStreamingPlayer(StreamingPlayer player){
+        System.out.println("Amplifier Set Streaming Player");
+        this.player = player;
+    }
     public void setStereoSound(){System.out.println("Amplifier Set Stereo Sound");}
     public void setSurroundSound(){System.out.println("Amplifier Set Stereo Surround Sound");}
     public void setTuner(){System.out.println("Amplifier Set Tuner");}
