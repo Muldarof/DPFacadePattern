@@ -18,7 +18,7 @@ public class Amplifier {
     public void setStereoSound(){System.out.println("Amplifier Set Stereo Sound");}
     public void setSurroundSound(){System.out.println("Amplifier Set Stereo Surround Sound");}
     public void setTuner(){System.out.println("Amplifier Set Tuner");}
-    public void setVolume(){System.out.println("Amplifier Set Volume");}
+    public void setVolume(int volume){System.out.println("Amplifier Set Volume to " + volume);}
     public String toString(){return "";}
 
 }
