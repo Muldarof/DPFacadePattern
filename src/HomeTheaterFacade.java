@@ -6,6 +6,7 @@ public class HomeTheaterFacade {
     TheaterLights lights;
     Screen screen;
     PopcornPopper popper;
+    String movie;
 
     public HomeTheaterFacade(Amplifier amp, Tuner tuner, StreamingPlayer player, Projector projector, TheaterLights lights, Screen screen, PopcornPopper popper) {
         this.amp = amp;
@@ -15,10 +16,12 @@ public class HomeTheaterFacade {
         this.lights = lights;
         this.screen = screen;
         this.popper = popper;
+        movie = "";
     }
 
     public void WatchMovie(String movie){
         System.out.println("Get Ready to Watch a Movie..." + movie);
+        this.movie = movie;
         popper.on();
         popper.pop();
         lights.dim(10);
@@ -40,7 +43,7 @@ public class HomeTheaterFacade {
         screen.up();
         projector.off();
         amp.off();
-        player.stop();
+        player.stop(movie);
         player.off();
 
     }
