@@ -22,7 +22,11 @@ public class HomeTheaterFacade {
         popper.on();
         popper.pop();
         lights.dim(10);
-
+        screen.down();
+        projector.on();
+        projector.wideScreenMode();
+        amp.on();
+        amp.setStreamingPlayer(player);
 
     }
     public void endMovie(){}
