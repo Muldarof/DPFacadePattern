@@ -27,6 +27,8 @@ public class HomeTheaterFacade {
         projector.wideScreenMode();
         amp.on();
         amp.setStreamingPlayer(player);
+        amp.setSurroundSound();
+        amp.setVolume(5);
 
     }
     public void endMovie(){}
