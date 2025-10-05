@@ -17,7 +17,14 @@ public class HomeTheaterFacade {
         this.popper = popper;
     }
 
-    public void WatchMovie(){}
+    public void WatchMovie(String movie){
+        System.out.println("Get Ready to Watch a Movie..." + movie);
+        popper.on();
+        popper.pop();
+        lights.dim(10);
+
+
+    }
     public void endMovie(){}
     public void listenToRadio(){}
     public void endRadio(){}
