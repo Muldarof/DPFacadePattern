@@ -8,12 +8,20 @@ public class Amplifier {
         this.tuner = tuner;
         this.player = player;
     }
+    public Amplifier() {
+
+    }
+
 
     public void on(){System.out.println("Amplifier On");}
     public void off(){System.out.println("Amplifier Off");}
     public void setStreamingPlayer(StreamingPlayer player){
         System.out.println("Amplifier Set Streaming Player");
         this.player = player;
+    }
+    public void setTuner(Tuner tuner){
+        System.out.println("Amplifier Set Tuner");
+        this.tuner = tuner;
     }
     public void setStereoSound(){System.out.println("Amplifier Set Stereo Sound");}
     public void setSurroundSound(){System.out.println("Amplifier Set Stereo Surround Sound");}
