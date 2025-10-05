@@ -3,10 +3,23 @@
 public class Main {
     public static void main(String[] args) {
 
+        Amplifier amp = new Amplifier();
+        Tuner tuner = new Tuner(amp);
+        StreamingPlayer player = new StreamingPlayer(amp);
 
-        Tuner tuner = new Tuner(new Amplifier());
-        StreamingPlayer player = new StreamingPlayer(new Amplifier());
-        Amplifier amp = new Amplifier(tuner)
+        amp.setTuner(tuner);
+        amp.setStreamingPlayer(player);
+
+        PopcornPopper popper = new PopcornPopper();
+        Screen screen = new Screen();
+        Projector projector = new Projector();
+        TheaterLights lights = new TheaterLights();
+
+        HomeTheaterFacade hometheater = new HomeTheaterFacade(amp, tuner, player, projector, lights, screen, popper);
+
+        hometheater.WatchMovie("Raiders of the Lost Ark");
+        hometheater.endMovie();
+
 
 
 
