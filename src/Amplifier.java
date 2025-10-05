@@ -1,10 +1,10 @@
 public class Amplifier {
     Tuner tuner;
-    Player player;
+    StreamingPlayer player;
 
-    public Amplifier(Tuner tuner, Player player) {
+    public Amplifier(Tuner tuner, StreamingPlayer player) {
         this.tuner = tuner;
-        this.Player = player;
+        this.player = player;
     }
 
     public void on(){System.out.println("Amplifier On");}
