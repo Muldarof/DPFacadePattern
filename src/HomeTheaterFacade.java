@@ -33,7 +33,17 @@ public class HomeTheaterFacade {
         player.play(movie);
 
     }
-    public void endMovie(){}
+    public void endMovie(){
+        System.out.println("Shutting movie theater down...");
+        popper.off();
+        lights.on();
+        screen.up();
+        projector.off();
+        amp.off();
+        player.stop();
+        player.off();
+
+    }
     public void listenToRadio(){}
     public void endRadio(){}
 
